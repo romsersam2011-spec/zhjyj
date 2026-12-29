@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.astrix.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["HeldItemRendererMixin", "ScreenMixin", "FireOverlayMixin", "InGameHudMixin", "DarknessFogMixin", "ZoomMixin", "MouseMixin", "LookMixin", "CameraMixin", "WaterOverlayMixin", "WaterFogMixin"], "injectors": { "defaultRequire": 0 } }
